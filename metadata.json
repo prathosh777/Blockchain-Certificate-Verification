@@ -1,0 +1,5 @@
+
+{
+  "name": "Blockchain Certificate Verification",
+  "description": "A web application to simulate a blockchain-based certificate verification system. Institutions can issue digital certificates, which are then stored on a simulated blockchain. Verifiers can then check the validity of these certificates using a unique ID."
+}
